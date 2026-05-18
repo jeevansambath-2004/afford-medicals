@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #08a5eebe;
+}
+
+nav {
+  background: #353a6483;
+  border-bottom: 1px solid #61f00f7e;
+}
+
+main {
+  background: #f1510670;
+  margin: 16px;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
